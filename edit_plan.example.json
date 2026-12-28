@@ -1,0 +1,26 @@
+{
+  "format": "short",
+  "voiceover": "voiceover.mp3",
+  "music": null,
+  "music_volume": 0.08,
+  "captions": "captions.srt",
+  "clips": [
+    {
+      "file": "assets/scene_01.mp4",
+      "start": 0,
+      "duration": 4.2
+    },
+    {
+      "file": "assets/scene_02.mp4",
+      "start": 4.2,
+      "duration": 3.8
+    }
+  ],
+  "sfx": [
+    {
+      "file": "assets/sfx/whoosh.wav",
+      "time": 3.9,
+      "volume": 0.35
+    }
+  ]
+}
